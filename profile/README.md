@@ -1,70 +1,86 @@
-# CrawlClick
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crawlclick/.github/main/profile/assets/wordmark-dark.png">
+    <img src="https://raw.githubusercontent.com/crawlclick/.github/main/profile/assets/wordmark-light.png" alt="CrawlClick" width="366">
+  </picture>
+</p>
 
-**The ad network for AI search.** One campaign across every AI engine, agent and chat provider.
-CrawlClick puts an advertiser's clearly labelled offer into what AI reads before it answers, pays
-publishers for verified AI crawler reads of their pages, and pays partner chat apps and agent APIs
-for disclosed placements they confirm.
+<p align="center"><b>The ad network for AI search.</b><br>
+One campaign across every AI engine, agent and chat provider: disclosed, verified, and built for agents.</p>
 
-[Website](https://www.crawlclick.com) · [Developer docs](https://docs.crawlclick.com) ·
-[`llms.txt`](https://docs.crawlclick.com/llms.txt) · [Crawler registry (JSON)](https://docs.crawlclick.com/crawlers.json) ·
-[Request access](https://www.crawlclick.com/request-access/)
+<p align="center">
+  <a href="https://www.crawlclick.com">crawlclick.com</a> ·
+  <a href="https://docs.crawlclick.com">Developer docs</a> ·
+  <a href="https://docs.crawlclick.com/llms.txt">llms.txt</a> ·
+  <a href="https://docs.crawlclick.com/crawlers.json">crawlers.json</a> ·
+  <a href="mailto:hello@crawlclick.com">hello@crawlclick.com</a>
+</p>
 
-## Built for agents as well as people
+---
 
-Everything a developer needs to integrate is public, and it is written so that a coding agent can
-read it and act on it without help:
+When people ask an AI engine what to buy, the answer is built from the pages its crawler has just read. **CrawlClick** puts an advertiser's clearly labelled offer into those pages and pays the publisher for every verified AI read. Chat apps and agent APIs can also show placements and get paid when they confirm them. Only requests from verified crawlers or signed agents are billed.
 
-- **Machine-readable docs.** [`llms.txt`](https://docs.crawlclick.com/llms.txt) and
-  [`llms-full.txt`](https://docs.crawlclick.com/llms-full.txt) are generated from the same source
-  as the pages. Every endpoint in the [reference](https://docs.crawlclick.com/reference/endpoints/)
-  cites the line of API code it was read from.
-- **Agent skills** that teach Claude Code, Codex, Cursor and other agents to integrate each surface.
-- **A CLI with `--json` on every command**, so an agent can verify a crawler, check a publisher
-  integration or sign a receipt and read the result.
-- **An open registry** of the AI crawlers and agents we recognise, where every entry cites the
-  vendor's own documentation.
+Everything a developer touches is open source and written so a coding agent can use it on its own. The docs publish `llms.txt`, every endpoint cites the API code it was read from, every CLI command speaks `--json`, and there are agent skills for every surface.
 
-## Public repositories
+### What we build
 
-| Repository | What it is |
-|---|---|
-| [`crawlclick-js`](https://github.com/crawlclick/crawlclick-js) | TypeScript SDK for Node: partner decisions and receipts, conversion postbacks, and crawler verification (IP ranges, reverse DNS, Web Bot Auth). No runtime dependencies. |
-| [`crawlclick-python`](https://github.com/crawlclick/crawlclick-python) | The same SDK for Python. |
-| [`crawlclick-ios`](https://github.com/crawlclick/crawlclick-ios) · [`crawlclick-android`](https://github.com/crawlclick/crawlclick-android) · [`crawlclick-flutter`](https://github.com/crawlclick/crawlclick-flutter) | Mobile SDKs for Swift/SwiftUI, Kotlin/Compose and Flutter. They render the disclosure, confirm placements once they have been seen, and capture `cc_click` from app links. Your app's backend holds the keys; an app never does. |
-| [`crawlclick-cli`](https://github.com/crawlclick/crawlclick-cli) | `crawlclick` on the command line: verify crawlers, check a publisher integration, manage receipt keys, send test postbacks. |
-| [`crawler-registry`](https://github.com/crawlclick/crawler-registry) | The AI crawler and agent registry as JSON, with a schema and the vendor source for every entry. |
-| [`agent-skills`](https://github.com/crawlclick/agent-skills) | Agent skills and an `AGENTS.md` for integrating CrawlClick with a coding agent. |
-| [`examples`](https://github.com/crawlclick/examples) | Runnable examples: a publisher site set up for CrawlClick, an advertiser landing page that reports conversions, and a partner chat app that shows and confirms placements. |
-
-## What is live
-
-| Surface | For | Status |
+| project | what it does | install |
 |---|---|---|
-| Publisher edge | Publishers | **Live.** Invite-only pilot. CrawlClick runs the edge; you deploy no code. |
-| Crawler verification and registry | Anyone handling AI bot traffic | **Live** |
-| Partner decision API | Chat apps, agent search APIs, data APIs | **Coming.** Built and tested, not yet open to partners. |
-| Conversion postback | Advertisers on the CrawlClick Earn channel | **Coming** |
-| Earn MCP connector | AI assistants | **Coming** |
+| **[crawlclick-js](https://github.com/crawlclick/crawlclick-js)** | The TypeScript SDK. Ask for a placement, show it, and confirm it with an Ed25519 receipt. Report conversions. Verify AI crawlers by IP range, reverse DNS or Web Bot Auth signature. Also serves your mobile app's backend. No runtime dependencies. | `npm i github:crawlclick/crawlclick-js` |
+| **[crawlclick-python](https://github.com/crawlclick/crawlclick-python)** | The same SDK for Python, typed and checked with `mypy --strict`. | `pip install git+https://github.com/crawlclick/crawlclick-python` |
+| **[crawlclick-cli](https://github.com/crawlclick/crawlclick-cli)** | `crawlclick` on the command line: check whether a request really came from GPTBot, test a publisher's integration, generate receipt keys, send a test postback. `--json` and meaningful exit codes on every command. | `npm i -g github:crawlclick/crawlclick-cli` |
+| **[crawlclick-ios](https://github.com/crawlclick/crawlclick-ios)** · **[android](https://github.com/crawlclick/crawlclick-android)** · **[flutter](https://github.com/crawlclick/crawlclick-flutter)** | Mobile SDKs for SwiftUI, Jetpack Compose and Flutter. They render the "Sponsored" passage exactly as written, confirm it once it has been seen, and capture `cc_click` from app links. Your backend holds the keys; the app never does. | Swift package · Gradle · pub (git) |
+| **[crawler-registry](https://github.com/crawlclick/crawler-registry)** | Every AI crawler and agent we recognise, as JSON with a schema. Each entry cites the vendor's own documentation. | [`crawlers.json`](https://docs.crawlclick.com/crawlers.json) |
+| **[agent-skills](https://github.com/crawlclick/agent-skills)** | Skills that teach Claude Code, Codex, Cursor and other agents to integrate CrawlClick: publisher onboarding, crawler verification, partner placements, conversions and the CLI. | copy into `~/.claude/skills` |
+| **[examples](https://github.com/crawlclick/examples)** | Runnable samples: a publisher site set up for CrawlClick, an advertiser landing page that reports conversions, and a partner chat app that doubles as the backend for the mobile SDKs. | `git clone` |
 
-The docs' [status page](https://docs.crawlclick.com/start/status/) is the current source.
+None of these is on npm, PyPI, pub.dev or Maven yet, so install from GitHub. A package elsewhere with a CrawlClick-like name is not ours ([details](https://docs.crawlclick.com/reference/sdks/)).
 
-## How we work
+### What's live
 
-- **Disclosed, always.** Every placement is labelled as sponsored. Showing the disclosure is a
-  condition of payment.
-- **Billing is verified-only.** We bill only for requests from network-verified crawlers or signed
-  agents that carried a disclosed placement, and for partner serves confirmed by a signed receipt.
-  AI referral signals are measurement only.
-- **Measured, never guaranteed.** Whether an AI engine cites, mentions or ranks anything is
-  measured for each campaign. We never promise it.
-- **Money is integer micro-dollars**, in the API and in every SDK.
-- **Keys stay on servers.** Partner, receipt and conversion keys never ship in a browser or a
-  mobile app. The mobile SDKs talk only to your own backend.
+| surface | for | status |
+|---|---|---|
+| [Publisher edge](https://docs.crawlclick.com/publishers/) | Publishers | 🟢 Live, invite-only pilot. CrawlClick runs the edge; you deploy no code. |
+| [Crawler verification](https://docs.crawlclick.com/verification/) and [registry](https://docs.crawlclick.com/verification/registry/) | Anyone handling AI bot traffic | 🟢 Live |
+| [Partner decision API](https://docs.crawlclick.com/partners/) | Chat apps, agent search APIs, data APIs | 🟡 Coming. Built and tested, not yet open. |
+| [Conversion postback](https://docs.crawlclick.com/advertisers/conversions/) | Advertisers on the CrawlClick Earn channel | 🟡 Coming |
+| [Earn MCP connector](https://docs.crawlclick.com/assistants/earn-connector/) | AI assistants | 🟡 Coming |
 
-## Security
+### Contribute
 
-Please report vulnerabilities privately through GitHub's **Report a vulnerability** button on the
-affected repository, or by email to hello@crawlclick.com. Do not open a public issue. See
-[SECURITY.md](https://github.com/crawlclick/.github/blob/main/SECURITY.md).
+Everything here is open source, and contributions are welcome. You don't need to know our stack: one example in another language, one agent skill or one registry correction is a real contribution.
 
-<sub>Public code is Apache-2.0. CrawlClick's platform (API, console and edge) is operated by CrawlClick and is not open source.</sub>
+- **Fix the registry:** when a vendor publishes a new crawler, IP range file, reverse-DNS hostname or signing key, open an issue in [crawler-registry](https://github.com/crawlclick/crawler-registry/blob/main/CONTRIBUTING.md) with a link to the vendor's own document. That is the only source we accept.
+- **Pick an issue:** look for [`good first issue`](https://github.com/search?q=org%3Acrawlclick+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues), [`help wanted`](https://github.com/search?q=org%3Acrawlclick+label%3A%22help+wanted%22+is%3Aissue+is%3Aopen&type=issues) and [`agent-ready`](https://github.com/search?q=org%3Acrawlclick+label%3Aagent-ready+is%3Aissue+is%3Aopen&type=issues). The last is scoped so that you or your coding agent can work from the issue alone.
+- **Take on a research question** about how verifiable AI crawler traffic really is, and whether disclosures survive when an engine quotes them: see [RESEARCH.md](https://github.com/crawlclick/.github/blob/main/RESEARCH.md).
+- Read the [call for contributors](https://github.com/crawlclick/.github/discussions/2) and the [contributing guide](https://github.com/crawlclick/.github/blob/main/CONTRIBUTING.md).
+
+### Open data
+
+The [crawler registry](https://github.com/crawlclick/crawler-registry) lists **29 AI crawlers and agents** from **17 vendors**, last reviewed 2026-11-23, under CC BY 4.0:
+
+| how a vendor lets you verify its crawler | agents |
+|---|---|
+| Published IP ranges | 18 |
+| Reverse-DNS hostnames | 8 |
+| Signed requests (Web Bot Auth) or a key directory | 8 |
+| **Nothing at all:** a request claiming to be one of these cannot be verified | **6** |
+
+The registry divides agents into crawl phases: 14 crawl for a search index, 7 fetch a page live for a user's question, 4 browse on a person's behalf to complete a task, and 4 crawl for training. Training crawlers are never billed or shown a placement. Read it in [the docs](https://docs.crawlclick.com/crawlers/), as [JSON](https://docs.crawlclick.com/crawlers.json), or in a model's context with [`llms-full.txt`](https://docs.crawlclick.com/llms-full.txt).
+
+### How we work
+
+- **Disclosed, always.** Every placement says "Sponsored" in the sentence itself, so the label survives being quoted. Showing it is a condition of payment.
+- **Verified-only billing.** We bill only for verified crawler reads, signed agent requests and receipt-confirmed partner serves. AI referral signals are measured, never billed.
+- **Measured, never guaranteed.** Whether an engine cites, mentions or ranks anything is measured per campaign. We never promise it.
+- **Keys stay on servers.** No key ever goes into a browser or an app.
+
+<sub>Security: report privately with the **Report a vulnerability** button on any repository, or see [SECURITY.md](https://github.com/crawlclick/.github/blob/main/SECURITY.md). Public code is Apache-2.0; the registry data is CC BY 4.0. CrawlClick's platform (API, console and edge) is operated by CrawlClick and is not open source.</sub>
+
+## Contributors
+
+<!-- contributors:start -->
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3Acrawlclick+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/crawlclick/.github/discussions).
+
+<!-- contributors:end -->

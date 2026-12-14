@@ -1,0 +1,10 @@
+{
+  "org": "crawlclick",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/search?q=org%3Acrawlclick+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues",
+  "discussions_url": "https://github.com/crawlclick/.github/discussions",
+  "max": 100
+}
