@@ -55,6 +55,25 @@ Everything here is open source, and contributions are welcome. You don't need to
 - **Take on a research question** about how verifiable AI crawler traffic really is, and whether disclosures survive when an engine quotes them: see [RESEARCH.md](https://github.com/crawlclick/.github/blob/main/RESEARCH.md).
 - Read the [call for contributors](https://github.com/crawlclick/.github/discussions/2) and the [contributing guide](https://github.com/crawlclick/.github/blob/main/CONTRIBUTING.md).
 
+### Pick a track
+
+Choose the kind of work you like, then take a `good first issue` in that track:
+
+- **Server SDKs: TypeScript and Python**: [crawlclick-js and crawlclick-python](https://github.com/search?q=repo%3Acrawlclick%2Fcrawlclick-js+repo%3Acrawlclick%2Fcrawlclick-python+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **Mobile: Swift, Kotlin and Dart**: [crawlclick-ios, crawlclick-android and crawlclick-flutter](https://github.com/search?q=repo%3Acrawlclick%2Fcrawlclick-ios+repo%3Acrawlclick%2Fcrawlclick-android+repo%3Acrawlclick%2Fcrawlclick-flutter+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **CLI, agent skills and examples**: [crawlclick-cli, agent-skills and examples](https://github.com/search?q=repo%3Acrawlclick%2Fcrawlclick-cli+repo%3Acrawlclick%2Fagent-skills+repo%3Acrawlclick%2Fexamples+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **Open data: the crawler registry**: [crawler-registry](https://github.com/search?q=repo%3Acrawlclick%2Fcrawler-registry+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+
+### Finished one? Try a second project
+
+The projects build on each other, so your first one gives you a head start on the next:
+
+- **crawler-registry → crawlclick-js**: the SDK's crawler verification loads the registry's `crawlers.json`.
+- **crawlclick-js → crawlclick-cli**: the CLI is built on the TypeScript SDK.
+- **examples → mobile SDKs**: the partner chat example doubles as the backend for apps using the iOS, Android and Flutter SDKs.
+
+[`integration` issues](https://github.com/search?q=org%3Acrawlclick+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues) connect a project to a framework, package registry or server. Once you have a merged pull request, you can add yourself to **[CrawlClick talent](https://github.com/crawlclick/talent)**, which links your merged work. Tips on making your work count: **[STANDING-OUT.md](https://github.com/crawlclick/.github/blob/main/STANDING-OUT.md)**.
+
 ### Open data
 
 The [crawler registry](https://github.com/crawlclick/crawler-registry) lists **29 AI crawlers and agents** from **17 vendors**, last reviewed 2026-11-23, under CC BY 4.0:

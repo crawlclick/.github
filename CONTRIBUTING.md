@@ -26,6 +26,9 @@ Open work is labelled across the organisation:
 - [`help wanted`](https://github.com/search?q=org%3Acrawlclick+label%3A%22help+wanted%22+is%3Aissue+is%3Aopen&type=issues): larger, and we'd welcome help with it.
 - [`agent-ready`](https://github.com/search?q=org%3Acrawlclick+label%3Aagent-ready+is%3Aissue+is%3Aopen&type=issues): scoped well enough that you, or your coding agent, can do it from the issue alone.
 - [`research`](https://github.com/search?q=org%3Acrawlclick+label%3Aresearch+is%3Aissue+is%3Aopen&type=issues): open questions; see [RESEARCH.md](RESEARCH.md).
+- [`integration`](https://github.com/search?q=org%3Acrawlclick+label%3Aintegration+is%3Aissue+is%3Aopen&type=issues): connects a project to a framework, package registry or server. A good second issue once you know one codebase.
+
+Not sure where to begin? The [organisation page](https://github.com/crawlclick) groups open issues into tracks (server SDKs, mobile, CLI and skills, the registry) and suggests a second project that builds on your first.
 
 Comment on an issue before you start, so that work doesn't overlap.
 
@@ -51,6 +54,10 @@ Comment on an issue before you start, so that work doesn't overlap.
 - **The registry cites vendors.** An entry changes only on the strength of the vendor's own published document.
 
 By contributing, you agree that your contribution is licensed under the repository's licence: Apache-2.0, or CC BY 4.0 for the registry data.
+
+## Credit
+
+Every merged pull request puts you on the contributors wall on the [organisation page](https://github.com/crawlclick). Once you have one, you can add yourself to [CrawlClick talent](https://github.com/crawlclick/talent) ([how to join](https://github.com/crawlclick/talent/blob/main/JOINING.md)); your page links your merged pull requests. For more ways to make your work count, read [Standing out as a CrawlClick contributor](STANDING-OUT.md).
 
 ## Code of conduct
 
