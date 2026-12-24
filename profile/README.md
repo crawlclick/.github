@@ -106,6 +106,7 @@ The registry divides agents into crawl phases: 14 crawl for a search index, 7 fe
 <a href="https://github.com/WTiebebedigha22"><img src="https://github.com/WTiebebedigha22.png?size=96" width="48" height="48" alt="WTiebebedigha22" title="WTiebebedigha22"></a>
 <a href="https://github.com/Mouhitha"><img src="https://github.com/Mouhitha.png?size=96" width="48" height="48" alt="Mouhitha" title="Mouhitha"></a>
 <a href="https://github.com/ahmaddabeer"><img src="https://github.com/ahmaddabeer.png?size=96" width="48" height="48" alt="ahmaddabeer" title="ahmaddabeer"></a>
+<a href="https://github.com/sarbastss"><img src="https://github.com/sarbastss.png?size=96" width="48" height="48" alt="sarbastss" title="sarbastss"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3Acrawlclick+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/crawlclick/.github/discussions).
