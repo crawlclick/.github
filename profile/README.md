@@ -101,12 +101,17 @@ The registry divides agents into crawl phases: 14 crawl for a search index, 7 fe
 <!-- contributors:start -->
 
 <p align="left">
+<a href="https://github.com/atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7" title="atirupati7"></a>
+<a href="https://github.com/AhmadBilalDSA"><img src="https://github.com/AhmadBilalDSA.png?size=96" width="48" height="48" alt="AhmadBilalDSA" title="AhmadBilalDSA"></a>
 <a href="https://github.com/Mahdere2"><img src="https://github.com/Mahdere2.png?size=96" width="48" height="48" alt="Mahdere2" title="Mahdere2"></a>
+<a href="https://github.com/ahmaddabeer"><img src="https://github.com/ahmaddabeer.png?size=96" width="48" height="48" alt="ahmaddabeer" title="ahmaddabeer"></a>
 <a href="https://github.com/aliang5204"><img src="https://github.com/aliang5204.png?size=96" width="48" height="48" alt="aliang5204" title="aliang5204"></a>
 <a href="https://github.com/WTiebebedigha22"><img src="https://github.com/WTiebebedigha22.png?size=96" width="48" height="48" alt="WTiebebedigha22" title="WTiebebedigha22"></a>
 <a href="https://github.com/Mouhitha"><img src="https://github.com/Mouhitha.png?size=96" width="48" height="48" alt="Mouhitha" title="Mouhitha"></a>
-<a href="https://github.com/ahmaddabeer"><img src="https://github.com/ahmaddabeer.png?size=96" width="48" height="48" alt="ahmaddabeer" title="ahmaddabeer"></a>
 <a href="https://github.com/sarbastss"><img src="https://github.com/sarbastss.png?size=96" width="48" height="48" alt="sarbastss" title="sarbastss"></a>
+<a href="https://github.com/KaranDev316"><img src="https://github.com/KaranDev316.png?size=96" width="48" height="48" alt="KaranDev316" title="KaranDev316"></a>
+<a href="https://github.com/jayoss152"><img src="https://github.com/jayoss152.png?size=96" width="48" height="48" alt="jayoss152" title="jayoss152"></a>
+<a href="https://github.com/dhayveed"><img src="https://github.com/dhayveed.png?size=96" width="48" height="48" alt="dhayveed" title="dhayveed"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3Acrawlclick+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/crawlclick/.github/discussions).
